@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Star Pizza House</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="View the full menu for Pizza House Restaurant (Star Pizza House) in Vavuniya, Sri Lanka. Order your favorites today!">
+    
+    <!-- Fonts and Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+
+    <!-- jsPDF Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+
+    {% include 'components/navbar.html' %}
+    
+    <!-- Spacing for fixed navbar on non-hero pages -->
+    <div style="height: 80px;"></div>
+    
+    {% include 'components/menu.html' %}
+    
+    {% include 'components/footer.html' %}
+    
+    {% include 'components/cart.html' %}
+
+    <!-- Custom JS -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-slider">
+            <div class="slide active" style="background-image: url('{{ url_for('static', filename='images/front side img 2 night view.webp') }}')"></div>
+            <div class="slide" style="background-image: url('{{ url_for('static', filename='images/in side img3.webp') }}')"></div>
+            <div class="slide" style="background-image: url('{{ url_for('static', filename='images/in side img2.webp') }}')"></div>
+            <div class="slide" style="background-image: url('{{ url_for('static', filename='images/in side img4.webp') }}')"></div>
+            <div class="slide" style="background-image: url('{{ url_for('static', filename='images/front side img1.webp') }}')"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-radial-glow"></div>
+        <div class="hero-container section-inner">
+            <div class="hero-left">
+                <p class="hero-eyebrow">Premium Quality &nbsp;·&nbsp; Vavuniya</p>
+                <h1 class="hero-title">Star Pizza House<br><span class="gradient-text">&amp; Restaurant</span></h1>
+                <p class="hero-subtitle">Vavuniya's premium dining destination. Simply made with love, utilizing high-quality fresh local ingredients and signature recipes.</p>
+                <div class="hero-buttons">
+                    <a href="/menu" class="btn btn-primary-glow">Explore Menu</a>
+                    <a href="https://search.google.com/local/writereview?placeid=ChIJ9-o_47UV_DoRrTfosZECIo0" target="_blank" class="btn btn-secondary-border">
+                        <i class="fa-brands fa-google"></i> Leave Review
+                    </a>
+                </div>
+                <p class="hero-location"><i class="fa-solid fa-location-dot"></i> No-33, Jaffna Road, Vavuniya, Sri Lanka.</p>
+            </div>
+            <div class="hero-right">
+                <div class="floating-card">
+                    <div class="floating-card-glass">
+                        <div class="floating-badge">
+                            <i class="fa-solid fa-fire"></i> Hot &amp; Fresh
+                        </div>
+                        <img src="{{ url_for('static', filename='images/foodes 1.webp') }}" alt="Signature Pizza" class="floating-pizza-img">
+                        <div class="floating-card-info">
+                            <h3>Deviled Chicken</h3>
+                            <p>Our top-rated signature dish</p>
+                            <span class="price-tag">Rs. 1,900</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>

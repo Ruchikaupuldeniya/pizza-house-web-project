@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Star Pizza House - Vavuniya</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Pizza House Restaurant (Star Pizza House) in Vavuniya, Sri Lanka. Enjoy the best pizzas, kottu, fried rice, and more at No-33, Jaffna Road.">
+    <meta name="keywords" content="Star Pizza House, Vavuniya, Pizza, Kottu, Fried Rice, Restaurant">
+    
+    <!-- Fonts and Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+
+    <!-- jsPDF Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+
+    {% include 'components/navbar.html' %}
+    
+    {% include 'components/hero.html' %}
+    
+    {% include 'components/features.html' %}
+    
+    {% include 'components/atmosphere.html' %}
+    
+    {% include 'components/contact.html' %}
+    
+    {% include 'components/map.html' %}
+    
+    {% include 'components/footer.html' %}
+    
+    {% include 'components/cart.html' %}
+
+    <!-- Custom JS -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

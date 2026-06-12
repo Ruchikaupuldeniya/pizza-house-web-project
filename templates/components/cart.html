@@ -1,0 +1,39 @@
+    <!-- Shopping Cart Overlay -->
+    <div id="cart-overlay" class="cart-overlay">
+        <div class="cart-modal">
+            <div class="cart-header">
+                <h3>Your Order</h3>
+                <button id="close-cart"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="cart-body" id="cart-items-container">
+                <p class="empty-cart-msg">Your cart is empty.</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cart-total-amount">Rs. 0</span>
+                </div>
+                <button id="checkout-btn" class="btn btn-fill w-100" disabled>Place Order</button>
+                <div id="order-feedback" class="feedback-msg"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Order Channel Selector Modal (Mobile Only) -->
+    <div id="channel-modal" class="channel-modal">
+        <div class="channel-modal-card">
+            <button id="close-channel-modal" class="channel-modal-close-btn" aria-label="Close modal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <h3>Choose Order Method</h3>
+            <p>Would you like to send your order via Email (with the PDF receipt attached) or directly via SMS Text Message?</p>
+            <div class="channel-options">
+                <button id="channel-email-btn" class="btn btn-fill">
+                    <i class="fa-solid fa-envelope"></i> Send via Email
+                </button>
+                <button id="channel-sms-btn" class="btn btn-outline">
+                    <i class="fa-solid fa-message"></i> Send via SMS
+                </button>
+            </div>
+        </div>
+    </div>

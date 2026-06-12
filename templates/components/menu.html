@@ -1,0 +1,34 @@
+    <!-- Digital Menu Section -->
+    <section id="menu" class="menu-section">
+        <div class="section-inner">
+            <div class="section-header">
+                <p class="eyebrow">Delicious</p>
+                <div class="rule center"></div>
+                <h2 class="section-title">Our <em>Menu</em></h2>
+                <p>Explore our wide selection of freshly prepared pizzas, kottu, rice, drinks, and desserts.</p>
+            </div>
+
+            <div class="menu-search-wrapper">
+                <div class="search-input-group">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" id="menu-search" placeholder="Search menu (e.g., deviled chicken, fried rice...)" autocomplete="off">
+                    <button id="search-clear-btn" class="search-clear-btn" aria-label="Clear Search" style="display: none;">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="menu-filters" id="menu-filters">
+                <button class="filter-btn active" data-filter="Pizzas">Pizzas</button>
+                <button class="filter-btn" data-filter="Rice_and_Noodles">Rice & Noodles</button>
+                <button class="filter-btn" data-filter="Local_Favorites">Local Favorites</button>
+                <button class="filter-btn" data-filter="Soups_and_Sides">Soups & Sides</button>
+                <button class="filter-btn" data-filter="Drinks_and_Desserts">Drinks & Desserts</button>
+            </div>
+
+            <!-- Menu Container filled dynamically via JS -->
+            <div class="menu-container" id="menu-container">
+                <div class="loader">Loading Menu...</div>
+            </div>
+        </div>
+    </section>
